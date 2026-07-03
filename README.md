@@ -18,6 +18,16 @@ claude plugin install hackathon@hackathon-sprint
 
 인자를 생략하면 주제를 물어본 뒤 시작한다.
 
+브랜드 디자인을 입히고 싶으면 아이디어에 덧붙인다:
+
+```
+/hackathon:go 반려식물 관리 앱 디자인: linear.app
+```
+
+[getdesign.md](https://getdesign.md) 카탈로그(GitHub `VoltAgent/awesome-design-md`,
+linear.app·vercel·stripe·notion 등 74개 브랜드)에서 DESIGN.md를 가져와 designer의
+스타일 계약으로 쓴다. 지정하지 않으면 아이디어 톤에 어울리는 브랜드를 자동 선택한다.
+
 ## 무엇이 나오나
 
 현재 작업 디렉토리 아래 `<아이디어-슬러그>/` 폴더에:
