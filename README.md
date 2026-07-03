@@ -32,7 +32,7 @@ claude plugin install hackathon@hackathon-sprint
 |---|---|
 | 0–3분 | 킥오프: MVP 스코프·스택·파일 소유권·기능 컷 우선순위 확정 |
 | 3–6분 | ideator 3개 병렬: 차별화 포인트·데모 시나리오 탐색 |
-| 6–24분 | builder / designer / pitcher 병렬 빌드 (파일 소유권 계약) |
+| 6–24분 | builder / data-scout / designer / pitcher 병렬 빌드 (파일 소유권 계약) |
 | 24–30분 | 통합·실행 검증·데모 스크립트 확정 |
 
 ## 구성
@@ -40,5 +40,6 @@ claude plugin install hackathon@hackathon-sprint
 - `commands/go.md` — `/hackathon:go` 오케스트레이터
 - `agents/ideator.md` — 아이디어 각도 탐색 (읽기 전용)
 - `agents/builder.md` — 기능 구현
+- `agents/data-scout.md` — 목 데이터 조사·제작
 - `agents/designer.md` — UI/비주얼
 - `agents/pitcher.md` — PITCH.md / README 작성

@@ -23,7 +23,7 @@ $ARGUMENTS가 비어 있으면 사용자에게 주제 한 줄을 물어본 뒤 �
 
 ## 에이전트 스폰 공통 규칙
 
-- 이 플러그인의 에이전트 타입 `ideator`, `builder`, `designer`, `pitcher`를
+- 이 플러그인의 에이전트 타입 `ideator`, `builder`, `designer`, `pitcher`, `data-scout`를
   Agent tool의 subagent_type으로 사용한다. 해당 타입이 목록에 없으면
   `general-purpose`로 스폰하되, 위 에이전트의 역할 규칙(담당 파일 제한, 계약 준수)을
   프롬프트에 직접 포함시킨다.
@@ -44,8 +44,8 @@ $ARGUMENTS가 비어 있으면 사용자에게 주제 한 줄을 물어본 뒤 �
 
    | 에이전트 | 담당 파일 | 영역 |
    |---|---|---|
-   | builder A | `app.js` | 코어 로직 |
-   | builder B | `data.js` | 목 데이터/픽스처 |
+   | builder | `app.js` | 코어 로직 |
+   | data-scout | `data.js` | 목 데이터 조사·제작 |
    | designer | `index.html`, `style.css` | 마크업/스타일 |
    | pitcher | `PITCH.md`, `README.md` | 발표자료 |
 
@@ -95,6 +95,8 @@ ideator 3개를 **한 메시지에서 동시에** 스폰한다. 각각 다른 �
 ```
 
 - pitcher에게는 채택된 아이디어·차별화 포인트·데모 시나리오·전체 기능 목록을 준다.
+- data-scout에게는 아이디어의 도메인과 데이터 스키마 계약(필드 이름·타입·형식)을 준다.
+  현실감 있는 목 데이터가 데모 품질을 결정하므로 스키마를 구체적으로 준다.
 - 빌드 중 오케스트레이터는 놀지 않는다: 결과물 디렉토리 구조 준비, 실행 검증 명령
   준비(어떻게 실행해볼지), 데모 시나리오 리허설 계획을 정리한다.
 
