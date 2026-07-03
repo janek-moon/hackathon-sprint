@@ -88,7 +88,7 @@ hackathon-sprint/
 로컬 마켓플레이스로 등록:
 ```
 claude plugin marketplace add /Users/eunhomoon/Documents/dev/plugin/hackathon-sprint
-claude plugin install hackathon-sprint@hackathon-sprint
+claude plugin install hackathon@hackathon-sprint
 ```
 디렉토리 자체가 마켓플레이스 역할을 하도록 `.claude-plugin/marketplace.json`을 포함한다.
 
