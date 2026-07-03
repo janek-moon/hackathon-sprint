@@ -1,5 +1,6 @@
 {
   "name": "hackathon-sprint",
+  "description": "30분 해커톤 스프린트 플러그인 로컬 마켓플레이스",
   "owner": {
     "name": "eunho.moon"
   },
